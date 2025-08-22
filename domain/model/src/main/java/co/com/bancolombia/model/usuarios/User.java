@@ -13,7 +13,7 @@ import java.util.UUID;
 //@NoArgsConstructor
 @AllArgsConstructor
 @Builder(toBuilder = true)
-public class Usuario {
+public class User {
 
     private UUID id;
     private String name;
